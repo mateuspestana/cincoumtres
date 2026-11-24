@@ -234,7 +234,8 @@ CE-16,CE,143632,Domingos Neto,titular,2023-02-01,,,,
 CE-17,CE,220658,Luiz Gastão,titular,2023-02-01,,,,
 CE-18,CE,141464,José Airton Félix Cirilo,titular,2023-02-01,,,,
 CE-19,CE,141470,José Guimarães,titular,2023-02-01,2026-04-14,,,Ministro de Estado
-CE-19,CE,74295,Inácio Arruda,suplente,2026-04-14,,alta,partido/federação,
+CE-19,CE,74295,Inácio Arruda,suplente,2026-04-14,2026-11-23,alta,partido/federação,Volta do titular
+CE-19,CE,141470,José Guimarães,titular,2026-11-23,,,,
 CE-20,CE,178866,Luizianne Lins,titular,2023-02-01,,,,
 CE-21,CE,74454,Eunício Oliveira,titular,2023-02-01,2025-06-12,,,Licença (afastamento conjunto)
 CE-21,CE,233218,Nelinho Freitas,suplente,2025-06-16,2025-10-11,alta,partido/federação,Volta do titular
@@ -731,12 +732,12 @@ SP-22,SP,141456,Jilmar Tatto,titular,2023-02-01,,,,
 SP-23,SP,220640,Juliana Cardoso,titular,2023-02-01,,,,
 SP-24,SP,162067,Kiko Celeguim,titular,2023-02-01,,,,
 SP-25,SP,220636,Luiz Marinho,titular,2023-02-01,2023-02-02,,,Ministro de Estado
-SP-25,SP,178987,Orlando Silva,suplente,2023-02-02,2025-02-01,alta,"partido/federação, mais próxima",Volta do titular
+SP-25,SP,221148,Alfredinho,suplente,2023-02-07,2025-02-01,alta,volta do titular,Volta do titular
 SP-25,SP,220636,Luiz Marinho,titular,2025-02-01,2025-02-03,,,Ministro de Estado
 SP-25,SP,178987,Orlando Silva,suplente,2025-02-03,,alta,"partido/federação, mais próxima",
 SP-26,SP,178986,Nilto Tatto,titular,2023-02-01,,,,
 SP-27,SP,141488,Paulo Teixeira,titular,2023-02-01,2023-02-02,,,Ministro de Estado
-SP-27,SP,221148,Alfredinho,suplente,2023-02-07,2025-02-01,alta,volta do titular,Volta do titular
+SP-27,SP,178987,Orlando Silva,suplente,2023-02-02,2025-02-01,alta,volta do titular,Volta do titular
 SP-27,SP,141488,Paulo Teixeira,titular,2025-02-01,2025-02-03,,,Ministro de Estado
 SP-27,SP,74283,Vicentinho,suplente,2025-02-03,2026-03-31,alta,partido/federação,Volta do titular
 SP-27,SP,141488,Paulo Teixeira,titular,2026-03-31,,,,
@@ -835,11 +836,11 @@ PR-01,PR,220698,Beto Preto,titular,2026-04-06,,,,
 PR-02,PR,178832,Leandre,titular,2023-02-01,2023-02-15,,,Secretário de Estado
 PR-02,PR,223128,Rodrigo Estacho,suplente,2023-02-15,2023-11-21,alta,partido/federação,Volta do titular
 PR-02,PR,178832,Leandre,titular,2023-11-21,2023-11-24,,,Secretário de Estado
-PR-02,PR,205865,Reinhold Stephanes,suplente,2023-11-24,2024-12-03,alta,volta do titular,Volta do titular
+PR-02,PR,223128,Rodrigo Estacho,suplente,2023-11-24,2024-12-03,alta,"partido/federação, mais próxima",Volta do titular
 PR-02,PR,178832,Leandre,titular,2024-12-03,2024-12-04,,,Secretário de Estado
 PR-02,PR,223128,Rodrigo Estacho,suplente,2024-12-04,2025-11-13,alta,"partido/federação, mais próxima",Volta do titular
 PR-02,PR,178832,Leandre,titular,2025-11-13,2025-11-14,,,Secretário de Estado
-PR-02,PR,223128,Rodrigo Estacho,suplente,2025-11-14,2026-04-06,alta,volta do titular,Volta do titular
+PR-02,PR,205865,Reinhold Stephanes,suplente,2025-11-14,2026-04-06,alta,partido/federação,Volta do titular
 PR-02,PR,178832,Leandre,titular,2026-04-06,,,,
 PR-03,PR,204410,Luisa Canziani,titular,2023-02-01,,,,
 PR-04,PR,162332,Luiz Nishimori,titular,2023-02-01,,,,
@@ -847,11 +848,11 @@ PR-05,PR,220685,Paulo Litro,titular,2023-02-01,,,,
 PR-06,PR,160621,Sandro Alex,titular,2023-02-01,2023-04-12,,,Secretário de Estado
 PR-06,PR,205865,Reinhold Stephanes,suplente,2023-04-12,2023-11-21,alta,partido/federação,Volta do titular
 PR-06,PR,160621,Sandro Alex,titular,2023-11-21,2023-11-24,,,Secretário de Estado
-PR-06,PR,223128,Rodrigo Estacho,suplente,2023-11-24,2024-12-03,alta,volta do titular,Volta do titular
+PR-06,PR,205865,Reinhold Stephanes,suplente,2023-11-24,2024-12-03,alta,partido/federação,Volta do titular
 PR-06,PR,160621,Sandro Alex,titular,2024-12-03,2024-12-04,,,Secretário de Estado
 PR-06,PR,205865,Reinhold Stephanes,suplente,2024-12-04,2025-11-13,alta,"partido/federação, mais próxima",Volta do titular
 PR-06,PR,160621,Sandro Alex,titular,2025-11-13,2025-11-14,,,Secretário de Estado
-PR-06,PR,205865,Reinhold Stephanes,suplente,2025-11-14,2026-04-06,alta,volta do titular,Volta do titular
+PR-06,PR,223128,Rodrigo Estacho,suplente,2025-11-14,2026-04-06,alta,"partido/federação, mais próxima",Volta do titular
 PR-06,PR,160621,Sandro Alex,titular,2026-04-06,,,,
 PR-07,PR,204387,Sargento Fahur,titular,2023-02-01,,,,
 PR-08,PR,178927,Aliel Machado,titular,2023-02-01,,,,
