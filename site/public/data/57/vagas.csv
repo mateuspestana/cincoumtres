@@ -833,14 +833,14 @@ PR-01,PR,138286,Luciano Alves,suplente,2023-11-29,2024-06-06,alta,partido/federa
 PR-01,PR,220698,Beto Preto,titular,2024-06-06,2024-11-14,,,Secretário de Estado
 PR-01,PR,138286,Luciano Alves,suplente,2024-11-14,2024-12-03,alta,partido/federação,Volta do titular
 PR-01,PR,220698,Beto Preto,titular,2024-12-03,2024-12-04,,,Secretário de Estado
-PR-01,PR,138286,Luciano Alves,suplente,2024-12-04,2025-11-13,alta,partido/federação,Volta do titular
+PR-01,PR,205865,Reinhold Stephanes,suplente,2024-12-04,2025-11-13,alta,volta do titular,Volta do titular
 PR-01,PR,220698,Beto Preto,titular,2025-11-13,2025-11-17,,,Secretário de Estado
 PR-01,PR,138286,Luciano Alves,suplente,2025-11-17,2026-04-06,alta,partido/federação,Volta do titular
 PR-01,PR,220698,Beto Preto,titular,2026-04-06,,,,
 PR-02,PR,178832,Leandre,titular,2023-02-01,2023-02-15,,,Secretário de Estado
 PR-02,PR,223128,Rodrigo Estacho,suplente,2023-02-15,2023-11-21,alta,partido/federação,Volta do titular
 PR-02,PR,178832,Leandre,titular,2023-11-21,2023-11-24,,,Secretário de Estado
-PR-02,PR,223128,Rodrigo Estacho,suplente,2023-11-24,2024-12-03,alta,"partido/federação, mais próxima",Volta do titular
+PR-02,PR,205865,Reinhold Stephanes,suplente,2023-11-24,2024-12-03,media,"vaga livre, mesma chave",Volta do titular
 PR-02,PR,178832,Leandre,titular,2024-12-03,2024-12-04,,,Secretário de Estado
 PR-02,PR,223128,Rodrigo Estacho,suplente,2024-12-04,2025-11-13,alta,"partido/federação, mais próxima",Volta do titular
 PR-02,PR,178832,Leandre,titular,2025-11-13,2025-11-14,,,Secretário de Estado
@@ -852,9 +852,9 @@ PR-05,PR,220685,Paulo Litro,titular,2023-02-01,,,,
 PR-06,PR,160621,Sandro Alex,titular,2023-02-01,2023-04-12,,,Secretário de Estado
 PR-06,PR,205865,Reinhold Stephanes,suplente,2023-04-12,2023-11-21,alta,partido/federação,Volta do titular
 PR-06,PR,160621,Sandro Alex,titular,2023-11-21,2023-11-24,,,Secretário de Estado
-PR-06,PR,205865,Reinhold Stephanes,suplente,2023-11-24,2024-12-03,alta,partido/federação,Volta do titular
+PR-06,PR,223128,Rodrigo Estacho,suplente,2023-11-24,2024-12-03,alta,volta do titular,Volta do titular
 PR-06,PR,160621,Sandro Alex,titular,2024-12-03,2024-12-04,,,Secretário de Estado
-PR-06,PR,205865,Reinhold Stephanes,suplente,2024-12-04,2025-11-13,alta,"partido/federação, mais próxima",Volta do titular
+PR-06,PR,138286,Luciano Alves,suplente,2024-12-04,2025-11-13,alta,volta do titular,Volta do titular
 PR-06,PR,160621,Sandro Alex,titular,2025-11-13,2025-11-14,,,Secretário de Estado
 PR-06,PR,223128,Rodrigo Estacho,suplente,2025-11-14,2026-04-06,alta,"partido/federação, mais próxima",Volta do titular
 PR-06,PR,160621,Sandro Alex,titular,2026-04-06,,,,
@@ -890,7 +890,8 @@ PR-22,PR,204411,Filipe Barros,titular,2023-02-01,,,,
 PR-23,PR,74383,Giacobo,titular,2023-02-01,2026-05-05,,,Secretário de Estado
 PR-23,PR,225846,Itamar Paim,suplente,2026-05-05,2026-11-16,alta,partido/federação,Volta do titular
 PR-23,PR,74383,Giacobo,titular,2026-11-16,2026-11-23,,,Secretário de Estado
-PR-23,PR,225846,Itamar Paim,suplente,2026-11-23,,alta,partido/federação,
+PR-23,PR,225846,Itamar Paim,suplente,2026-11-23,2026-12-24,alta,partido/federação,Volta do titular
+PR-23,PR,74383,Giacobo,titular,2026-12-24,,,,
 PR-24,PR,204396,Vermelho,titular,2023-02-01,,,,
 PR-25,PR,178933,Sergio Souza,titular,2023-02-01,,,,
 PR-26,PR,220705,Deltan Dallagnol,titular,2023-02-01,2023-06-06,,,Perda de mandato
