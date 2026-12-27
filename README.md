@@ -79,25 +79,27 @@ Para guardar os parquets em outro lugar, use `CINCOUMTRES_TSE=/caminho`.
 
 Os arquivos de cada legislatura ficam em `site/public/data/<legislatura>/`: `meta.json`, `vagas.json`, `pessoas.json`, `serie.json` (titulares, suplentes e vagas em cada dia) e `vagas.csv`. O site lê só esses arquivos, e todo número exibido sai deles.
 
-## Atualização diária
+## Atualização em dias úteis
 
-O site é estático. Um timer em dias úteis (systemd, no servidor) roda `scripts/atualizar-diario.sh`: coleta na Câmara, processa e confere os dados e faz commit e push dos JSON em `site/public/data/`. A Vercel publica a cada push. Como a série avança um dia por vez, há um commit por dia útil (a série incorpora sábado e domingo na segunda-feira). Se alguma verificação falhar, nada é commitado e o site continua com os dados do dia anterior.
+O site é estático. No Omarchy, o timer systemd de usuário (`deploy/systemd/cincoumtres.timer`) roda `scripts/atualizar-diario.sh` de segunda a sexta às 9h de Brasília, com atraso aleatório de até cinco minutos. A rotina coleta na Câmara, processa e confere os dados, faz commit dos JSON em `site/public/data/` e envia ao GitHub. O Workers Builds publica o site a cada push. A série incorpora sábado e domingo na segunda-feira, usando as datas do histórico oficial; mudanças registradas somente depois entram na próxima coleta. Se alguma verificação falhar, nada é commitado e o site continua com os dados do dia anterior.
 
-O endereço público vem da variável `NEXT_PUBLIC_SITE_URL`, lida no build (canonical, sitemap, `og:image`). Na Vercel ela vale `https://cincoumtres.macape.dev`; sem ela, o build usa `http://localhost:4400`.
+O endereço público vem da variável `NEXT_PUBLIC_SITE_URL`, lida no build (canonical, sitemap, `og:image`). O comando `build:workers` define `https://cincoumtres.macape.dev`; sem a variável, o build local usa `http://localhost:4400`.
 
-## Publicação de teste no Cloudflare Workers
+## Hospedagem no Cloudflare Workers
 
-A exportação estática existente funciona também com Workers Static Assets, sem Worker JavaScript nem adaptador Next.js. A configuração está em `site/wrangler.jsonc`; não inclui domínio personalizado, rota de DNS ou mudança do deploy da Vercel. O endereço canônico permanece `https://cincoumtres.macape.dev`.
+O site usa Workers Static Assets: os arquivos exportados pelo Next.js são servidos diretamente, sem Worker JavaScript nem adaptador Next.js. A configuração está em `site/wrangler.jsonc`. O endereço público é `https://cincoumtres.macape.dev`; o endereço de teste é `https://cincoumtres.matheus-pestana.workers.dev`. A hospedagem não executa o coletor nem guarda os dados brutos: o Omarchy continua responsável pelo pipeline.
 
 ```bash
 cd site
 npm ci                         # Node.js 22+ para o Wrangler
 npm run build:workers          # gera out/ com a URL canônica
 npx wrangler deploy --dry-run  # valida o pacote, sem publicar
-npm run deploy:workers         # publica no endereço workers.dev
+npm run deploy:workers         # publica o Worker
 ```
 
-Para acompanhar automaticamente os commits do coletor, conectar o Worker ao GitHub pelo Workers Builds: branch `main`, diretório raiz `site`, comando de build `npm run build:workers`, comando de deploy `npm run deploy:workers` e Node.js 22+. O timer e o pipeline do Omarchy continuam os mesmos. Testar o endereço `workers.dev` antes de associar o domínio personalizado. Consulte a [documentação do Cloudflare](https://developers.cloudflare.com/workers/static-assets/migration-guides/vercel-to-workers/static-site/).
+A publicação automática pelo Workers Builds usa o repositório `mateuspestana/cincoumtres`, branch `main`, diretório raiz `site`, comando de build `npm run build:workers`, comando de deploy `npm run deploy:workers` e Node.js 22+. Assim, cada atualização publicada pelo timer no GitHub aciona um novo build sem precisar instalar Wrangler no Omarchy. A Vercel não é necessária para hospedar o Cincoumtres.
+
+O domínio personalizado é administrado pelo painel Cloudflare, em Workers & Pages → `cincoumtres` → Settings → Domains & Routes. Não declarar `routes` no Wrangler: a associação do domínio fica no painel e o token de build não precisa de permissão de alteração de rotas. Não alterar domínio, registros DNS de outros sites ou nameservers de `macape.dev` durante builds. Antes de qualquer mudança de DNS, testar o Worker pelo endereço `workers.dev` e verificar novamente o domínio personalizado após a alteração. Consulte a [documentação do Cloudflare](https://developers.cloudflare.com/workers/static-assets/migration-guides/vercel-to-workers/static-site/).
 
 ## Privacidade
 
