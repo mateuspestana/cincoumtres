@@ -44,3 +44,6 @@ next-env.d.ts
 /node_modules.nosync
 /.next.nosync
 /.next
+
+# Cloudflare Workers local state
+/.wrangler/

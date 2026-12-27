@@ -85,6 +85,20 @@ O site é estático. Um timer em dias úteis (systemd, no servidor) roda `script
 
 O endereço público vem da variável `NEXT_PUBLIC_SITE_URL`, lida no build (canonical, sitemap, `og:image`). Na Vercel ela vale `https://cincoumtres.macape.dev`; sem ela, o build usa `http://localhost:4400`.
 
+## Publicação de teste no Cloudflare Workers
+
+A exportação estática existente funciona também com Workers Static Assets, sem Worker JavaScript nem adaptador Next.js. A configuração está em `site/wrangler.jsonc`; não inclui domínio personalizado, rota de DNS ou mudança do deploy da Vercel. O endereço canônico permanece `https://cincoumtres.macape.dev`.
+
+```bash
+cd site
+npm ci                         # Node.js 22+ para o Wrangler
+npm run build:workers          # gera out/ com a URL canônica
+npx wrangler deploy --dry-run  # valida o pacote, sem publicar
+npm run deploy:workers         # publica no endereço workers.dev
+```
+
+Para acompanhar automaticamente os commits do coletor, conectar o Worker ao GitHub pelo Workers Builds: branch `main`, diretório raiz `site`, comando de build `npm run build:workers`, comando de deploy `npm run deploy:workers` e Node.js 22+. O timer e o pipeline do Omarchy continuam os mesmos. Testar o endereço `workers.dev` antes de associar o domínio personalizado. Consulte a [documentação do Cloudflare](https://developers.cloudflare.com/workers/static-assets/migration-guides/vercel-to-workers/static-site/).
+
 ## Privacidade
 
 O arquivo do TSE traz o CPF dos candidatos, e a API da Câmara traz o CPF dos deputados. O CPF só serve para cruzar as duas bases dentro do pipeline. `pipeline/tse/` e `pipeline/bruto/` ficam fora do git, e o `processar.py` confere que nenhum CPF chegou aos arquivos públicos.

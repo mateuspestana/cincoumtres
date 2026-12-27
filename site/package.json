@@ -6,7 +6,9 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "build:workers": "NEXT_PUBLIC_SITE_URL=https://cincoumtres.macape.dev next build",
+    "deploy:workers": "wrangler deploy"
   },
   "dependencies": {
     "d3-scale": "^4.0.3",
@@ -27,6 +29,7 @@
     "eslint": "^9",
     "eslint-config-next": "16.4.6",
     "playwright": "^1.65.1",
-    "typescript": "^5"
+    "typescript": "^5",
+    "wrangler": "^4.177.0"
   }
 }
