@@ -1,0 +1,12 @@
+[Unit]
+Description=Cinco Um Três: coleta, processa e publica os dados do dia
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/Documents/CincoUmTres
+Environment=PATH=%h/.local/share/mise/shims:%h/.local/bin:/usr/local/bin:/usr/bin:/bin
+ExecStart=%h/Documents/CincoUmTres/scripts/atualizar-diario.sh
+TimeoutStartSec=30min
+Nice=10

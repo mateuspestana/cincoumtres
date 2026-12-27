@@ -81,7 +81,7 @@ Os arquivos de cada legislatura ficam em `site/public/data/<legislatura>/`: `met
 
 ## Atualização diária
 
-O site é estático. Um timer diário (systemd, num servidor) roda `scripts/atualizar-diario.sh`: coleta na Câmara, processa e confere os dados e faz commit e push dos JSON em `site/public/data/`. A Vercel publica a cada push. Como a série avança um dia por vez, há um commit por dia. Se alguma verificação falhar, nada é commitado e o site continua com os dados do dia anterior.
+O site é estático. Um timer em dias úteis (systemd, no servidor) roda `scripts/atualizar-diario.sh`: coleta na Câmara, processa e confere os dados e faz commit e push dos JSON em `site/public/data/`. A Vercel publica a cada push. Como a série avança um dia por vez, há um commit por dia útil (a série incorpora sábado e domingo na segunda-feira). Se alguma verificação falhar, nada é commitado e o site continua com os dados do dia anterior.
 
 O endereço público vem da variável `NEXT_PUBLIC_SITE_URL`, lida no build (canonical, sitemap, `og:image`). Na Vercel ela vale `https://cincoumtres.macape.dev`; sem ela, o build usa `http://localhost:4400`.
 

@@ -1,0 +1,10 @@
+[Unit]
+Description=Cinco Um Três: atualização em dias úteis
+
+[Timer]
+OnCalendar=Mon..Fri *-*-* 09:00:00 America/Sao_Paulo
+RandomizedDelaySec=5min
+Persistent=true
+
+[Install]
+WantedBy=timers.target
